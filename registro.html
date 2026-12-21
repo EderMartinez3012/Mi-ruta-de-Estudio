@@ -1,21 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registro</title>
 </head>
-<body>
-    <h1>Registrar Sesión</h1>
-    <a href="index.html">Pagina Principal</a>
 
-    <form action="">
-        <label for="">Curso<input type="radio"></label><br>
-        <label for="">Fecha<input type="date"></label><br>
-        <label for="">Minutos estudiados<input type="number" placeholder="50" required></label><br>
-        <label for="">Tipo de actividad<input type="checkbox">Vi el video</label><br>
-        <label for=""><textarea name="" id="" placeholder="Notas"></textarea></label><br>
-        <button type="submit">Guardar sesión</button>
-    </form>
+<body>
+    <main>
+        <h1>Registrar sesión</h1>
+        <a href="index.html">Página principal</a>
+
+        <form action="">
+            <div>
+                <p>Curso</p>
+                <label><input type="radio" name="curso" value="python" checked> Python</label>
+                <label><input type="radio" name="curso" value="html-css"> HTML y CSS</label>
+                <!-- repite para los demás cursos -->
+            </div>
+            <div>
+                <label for="fecha">Fecha</label>
+                <input type="date" id="fecha" name="fecha" required>
+            </div>
+            <div>
+                <label for="minutos">Minutos estudiados</label>
+                <input type="number" id="minutos" name="minutos" placeholder="50" min="1" required>
+            </div>
+            <div>
+                <p>Tipo de actividad</p>
+                <label><input type="checkbox" name="actividad" value="video"> Vi el video</label>
+                <label><input type="checkbox" name="actividad" value="practica"> Hice práctica</label>
+            </div>
+            <div>
+                <label for="notas">Notas</label>
+                <textarea id="notas" name="notas" placeholder="Qué aprendiste o qué dudas quedaron"></textarea>
+            </div>
+            <button type="submit">Guardar sesión</button>
+        </form>
+    </main>
+
+    <footer>
+        <small>Proyecto de estudio, diciembre 2026 <a
+                href="https://github.com/EderMartinez3012/Mi-ruta-de-Estudio">Repositorio</a></small>
+    </footer>
 </body>
+
 </html>
