@@ -1,0 +1,26 @@
+:root {
+    --color-principal: blue;
+    --color-fondo: green;
+    --color-texto: gray;
+    --color-acento: yellow;
+    --tipografia: red;
+    --espaciado: purple;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1.5;
+    background: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+h1, h2, h3 {
+    font-size: 20px;
+}
+
