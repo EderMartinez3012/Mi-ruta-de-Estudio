@@ -24,3 +24,33 @@ h1, h2, h3 {
     font-size: 20px;
 }
 
+img {
+    max-width: 100%;
+    border-radius: 50%;
+}
+
+a {
+    color: var(--color-texto);
+    text-decoration: none;
+}
+
+ul, li {
+    color: var(--color-texto);
+    text-decoration: none;
+}
+
+a[href="https"] {
+    color: black;
+}
+
+.dia {
+    border: 5px;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 5px;
+    background: gray;
+}
+
+em {
+    color: rgb(134, 110, 110);
+}
