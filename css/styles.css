@@ -54,3 +54,34 @@ a[href="https"] {
 em {
     color: rgb(134, 110, 110);
 }
+
+label {
+    display: block;
+    margin: 5px;
+}
+
+input, textarea, button {
+    padding: 10px;
+    border: 7px;
+    border-radius: 10px;
+    width: 25px;
+}
+
+button {
+    background-color: var(--color-acento);
+}
+
+input[type="number"] {
+    border: 5px;
+    padding: 10px;
+    border-radius: 10%;
+}
+
+input[type="date"] {
+    background: var(--espaciado);
+}
+
+footer, small {
+    background-color: pink;
+    padding: 10px;
+}
